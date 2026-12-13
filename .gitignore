@@ -4,3 +4,6 @@ storybook-static
 .vercel
 .env*
 *.log
+
+test-results
+playwright-report
